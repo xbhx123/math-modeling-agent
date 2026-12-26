@@ -1,6 +1,6 @@
 # Math-Modeling-Agent（数学建模竞赛全自动流水线）
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![CUMCM](https://img.shields.io/badge/CUMCM-2026%20Compliant-blue.svg)](https://www.mcm.edu.cn)
 ![Tests](https://img.shields.io/badge/pytest-19%20passed-brightgreen.svg)
 
@@ -115,4 +115,8 @@ python -m pytest tests/ -q
 
 ## 📄 License
 
-MIT
+本项目采用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（source-available，非 OSI 开源）。
+
+- SPDX: `LicenseRef-MITNC-1.1`
+- 除 LICENSE 中定义的 Excluded Party 外，任何人可自由使用、复制、修改、分发和商用。
+- 第三方代码、素材和依赖保留其各自原有的许可与版权。
